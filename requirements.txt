@@ -7,4 +7,6 @@ transformers
 datasets
 evaluate
 scikit-learn
-Sastrawi
+wordcloud
+emoji
+accelerate
